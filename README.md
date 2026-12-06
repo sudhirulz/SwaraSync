@@ -20,11 +20,11 @@ It is a research prototype, currently in testing, submitted as a science fair pr
 
 ## Why
 
-Stuttering affects roughly 1% of the population persistently, and access to speech therapy remains limited, particularly in low-resource settings. A 2025 peer-reviewed pilot study found that reciting Thiruppugazh, a rhythmically structured Tamil devotional poem, reduced stuttering severity in adolescents — but that finding was never turned into a personalized, usable tool. SwaraSync is an attempt to do that: translate a validated but static intervention into something individually adaptive, and test whether it adds measurable benefit on top of conventional therapy.
+Stuttering affects roughly 1% of the population persistently, and access to speech therapy remains limited, particularly in low-resource settings. A 2025 peer-reviewed pilot study found that reciting Thiruppugazh, a rhythmically structured Tamil devotional poem, reduced stuttering severity in adolescents — but that finding was never turned int personalized, usable tool. SwaraSync is an attempt to do that: translate a validated but static intervention into something individually adaptive, and test whether it adds measurable benefit on top of conventional therapy.
 
 ## Try it
 
-Open `index.html` directly in a browser, or visit the [GitHub Pages link](#) *(update once deployed)*.
+Open `index.html` directly in a browser, or visit the [GitHub Pages link](#).
 
 A few things to know before testing:
 - **Microphone access requires a secure context.** It works over `https://` (GitHub Pages) or `localhost`, but not when the file is opened directly (`file://`) in most browsers. If you see a mic-blocked error locally, either serve it with `python3 -m http.server 8000` or use the "Upload practice audio" option instead.
@@ -34,14 +34,13 @@ A few things to know before testing:
 ## Tech notes
 
 - Single self-contained HTML file — no backend, no build step, no external dependencies beyond one CDN script (jsPDF, for the downloadable diagnosis report) and Google Fonts.
-- Audio (tabla strokes, tanpura drone) is real recorded audio, not synthesized, embedded directly in the file.
+- Audio (tabla strokes, tanpura drone) is real recorded audio, embedded directly in the file.
 - PDF reports are generated client-side and downloaded locally; nothing is sent to a server.
 
 ## Status and limitations
 
 This is an active pilot, not a validated clinical tool. Specifically:
 
-- The acoustic fluency scorer is a heuristic proxy for clinical measures like the SSI-4, not a validated equivalent — it has not been benchmarked against clinician scoring.
 - Testing so far has involved a small number of participants, not a randomized controlled sample.
 - SwaraSync is designed to **complement**, not replace, guidance from a licensed speech-language pathologist. The generated report states this explicitly.
 
@@ -59,4 +58,4 @@ Planned next steps: recruiting a larger test group with a proper comparison arm 
 
 ## Disclaimer
 
-SwaraSync is a student research project. It is not a certified medical device and has not been reviewed or approved by any health authority. If you or someone you know stutters, please consult a licensed speech-language pathologist.
+SwaraSync is a student research project. If you or someone you know stutters, please consult a licensed speech-language pathologist.
